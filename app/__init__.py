@@ -1,0 +1,1 @@
+"""NewsAlpha application package."""
